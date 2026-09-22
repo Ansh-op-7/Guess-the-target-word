@@ -1,0 +1,15 @@
+{
+  "name": "wordrank-workspace",
+  "version": "1.0.0",
+  "description": "Daily word-guessing game similar to Contexto",
+  "scripts": {
+    "postinstall": "npm.cmd run install:backend && npm.cmd run install:frontend",
+    "install:backend": "npm.cmd install --prefix backend",
+    "install:frontend": "npm.cmd install --prefix frontend",
+    "dev": "concurrently \"npm.cmd run dev --prefix backend\" \"npm.cmd run dev --prefix frontend\"",
+    "start": "concurrently \"npm.cmd run start --prefix backend\" \"npm.cmd run start --prefix frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
